@@ -1,0 +1,10 @@
+GERMANTT
+
+
+
+GERMANTS
+
+GERMANTRA
+
+
+HEBREW.. check... HASADIC? IF so then... is it ECHAD?
